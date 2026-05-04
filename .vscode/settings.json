@@ -1,0 +1,5 @@
+{
+    "cmake.configureEnvironment": {
+        "PICO_SDK_PATH": "/home/mohamed/pico_ws/src/pico-sdk",
+    },
+}
